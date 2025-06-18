@@ -1,20 +1,37 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import React from "react"
+import { Text, View } from 'react-native';
 
+//IMPORT PAGES
+import Home from "./src/Home";
+
+import Login from ".src/Login";
+
+//IMPORT STYLES
+import { styles } from "./src/styles/styles"
+
+
+// Fornece o componente que vai envolver nossa navegação!
+import { NavigationContainer } from "@react-navigation/native";
+// Importando as funções da Rota Stack
+import { createNativeStackNavigator } from "@react-navigation/native-stack";
+
+// Importa os Ícones
+import FontAwesome from "@expo/vector-icons/FontAwesome";
+import Feather from '@expo/vector-icons/Feather';
+
+// Cria uma instância para ultilizar as funções importadas
+const Stack = createNativeStackNavigator();
+
+// Importação do React e das bibliotecas necessárias
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    // Container de navegação
+    <NavigationContainer>
+      <Stack.Navigator initialRouteName="Login">
+        <Stack.Screen name='Login' component={Login} />
+        <Stack.Screen name='Home' component={Home} />
+      </Stack.Navigator>
+
+    </NavigationContainer>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
