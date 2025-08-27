@@ -3,7 +3,7 @@ import { StyleSheet } from "react-native";
 export const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#6D3914',
+    backgroundColor: 'black',
     justifyContent: 'center',
     alignItems: 'center',
     paddingHorizontal: 30,
