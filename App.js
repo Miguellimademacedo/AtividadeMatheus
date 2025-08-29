@@ -2,9 +2,13 @@ import React from 'react';
 import { NavigationContainer } from '@react-navigation/native';
 import { createStackNavigator } from '@react-navigation/stack';
 
-// Importa as telas
+// Import home
 import Home from './src/Home';
+
+// Import Login
 import Login from './src/Login';
+
+// Import filmes
 import Filmes from './src/Filmes';
 
 const Stack = createStackNavigator();
