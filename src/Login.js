@@ -11,7 +11,7 @@ export default function Login({ navigation }) {
   const [password, setPassword] = useState();
 
   const login = () => {
-    if (email === 'miguellima@gmail.com' && password === 'mnnao') {
+    if (email === 'miguellima@gmail.com' && password === '123') {
       navigation.navigate('Home')
     } else {
       alert("Email ou senha incorretos, tente novamente")
